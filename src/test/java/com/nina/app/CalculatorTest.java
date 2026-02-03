@@ -13,7 +13,7 @@ public class CalculatorTest {
     @Test
     void shouldMultiplyTwoNumbers() {
         int result = calculator.multiply(2,4);
-        assertEquals(10,result);
+        assertEquals(8,result);
     }
 
     @Test
